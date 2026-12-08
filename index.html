@@ -77,6 +77,8 @@ summary::after{content:"+";float:right;color:var(--red);font-size:26px;line-heig
 details[open] summary::after{content:"\2212"}
 details p{color:var(--mute);margin:10px 0 0;max-width:60ch}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.speed{animation:none}.card{transition:none}.card:hover{transform:none}}
+/* Oculta el cartel "Powered by Netlify" que tapaba un botón */
+#nl-badge-frame,#nl-hud-frame{display:none!important}
 </style>
 </head>
 <body>
